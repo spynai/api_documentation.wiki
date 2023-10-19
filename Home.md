@@ -2,7 +2,7 @@ We're excited to introduce you to the Fithub API, a gateway to seamlessly integr
 
 # Quickstart
 
-This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints to making successful requests and handling responses. Whether you're developing a fitness app, a health portal, or any application where wellness and personalized content matter, Fithub API is here to empower your vision.
+This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints to making successful requests and handling responses.
 
 ## Step 1: Setting up your API key
 
