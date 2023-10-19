@@ -1,1 +1,0 @@
-<b>Nugget:</b> Provide us with your company logo for your users to enjoy a custom branded experience.
