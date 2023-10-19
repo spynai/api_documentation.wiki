@@ -56,4 +56,4 @@ After authenticating user credentials and receiving the token, Fithub app experi
 
 `https://chat-6f260.web.app/corporation?token=<received token from authentication api>`
 
-Integrate the endpoint as an iframe or redirect your users to the web for a truly transformative wellness experience.
+Integrate the endpoint as an iframe, webview or redirect your users to the web for a truly transformative wellness experience.
