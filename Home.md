@@ -23,7 +23,9 @@ This is a POST API that accepts 4 arguments in its body:
     "name": string, // user name
     "email": string, // unique user email
     "api_key": string, // provided credential
-    "api_secret": string // provided credential
+    "api_secret": string, // provided credential
+    "sub_organization_id": string, // (optional) segment group of users by unique ids
+    "sub_organization_name": string, // (optional) segment names
 }
 ```
 
