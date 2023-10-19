@@ -40,10 +40,10 @@ The returned object from the endpoint is a json blob with the following data str
     "token": string | null,
     "success": boolean,
     "status": number {
-	200: "successfully signed in user"
-	400: "missing credentials in query"
-	410: "invalid credentials in query"
-	500: "internal server error"
+	200: "successfully signed in user",
+	400: "missing credentials in query",
+	410: "invalid credentials in query",
+	500: "internal server error",
 	510: "error creating user account in fit hub"
     },
     "error": string | null
