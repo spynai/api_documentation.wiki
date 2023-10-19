@@ -14,7 +14,7 @@ Before accessing the fithub app api, it is necessary for your users to be authen
 
 This is a POST API that accepts 4 arguments in its body:
 
-```json
+```javascript
 {
     "name": string, // user name
     "email": string, // unique user email
@@ -29,7 +29,7 @@ Example usage for the above API:
 
 The returned object from the endpoint is a json blob with the following data structure:
 
-```json
+```javascript
 {
     "token": string | null,
     "success": boolean,
