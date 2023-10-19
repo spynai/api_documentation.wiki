@@ -8,8 +8,8 @@ This documentation will provide you with all the essential information you need 
 
 We'll provide you with a unique api key and api secret. You'll need these credentials to authenticate users and integrate the Fithub experience within your app.
 
-> [!NOTE]
-> Make sure to not share the credentials with anyone! The API key and secret should remain private.
+[!NOTE]
+Make sure to not share the credentials with anyone! The API key and secret should remain private.
 
 ## Step 2: Authenticate User Credentials
 
