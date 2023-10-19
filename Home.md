@@ -16,7 +16,7 @@ Before accessing the fithub app api, it is necessary for your users to be authen
 
 `https://us-central1-chat-6f260.cloudfunctions.net/corporateApiAuthentication`
 
-This is a POST API that accepts 4 arguments in its body:
+This is a POST API that accepts 4 arguments in its body (and 2 optional fields):
 
 ```javascript
 {
