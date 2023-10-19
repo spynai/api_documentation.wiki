@@ -1,5 +1,9 @@
 # Quickstart
 
+We're excited to introduce you to the Fithub API, a gateway to seamlessly integrate the cutting-edge wellness experience of Fithub into your own applications. With the power of state-of-the-art GenAI technology, Fithub delivers hyper-personalized wellness content, and now you can bring this experience directly to your users through our APIs.
+
+This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints to making successful requests and handling responses. Whether you're developing a fitness app, a health portal, or any application where wellness and personalized content matter, Fithub API is here to empower your vision.
+
 ## Step 1: Setting up your API key
 
 We'll provide you with a unique api key and api secret. You'll need these credentials to authenticate users and integrate the Fithub experience within your app.
