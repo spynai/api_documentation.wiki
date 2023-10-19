@@ -10,6 +10,8 @@ We'll provide you with a unique api key and api secret. You'll need these creden
 
 <b>Note:</b> Make sure to not share the credentials with anyone! The API key and secret should remain private.
 
+<b>Nugget:</b> Provide us with your company logo for your users to enjoy a custom branded experience.
+
 ## Step 2: Authenticate User Credentials
 
 Before accessing the fithub app api, it is necessary for your users to be authenticated. Send an authentication request to the following endpoint using the library of your choice or the terminal:
