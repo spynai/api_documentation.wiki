@@ -62,4 +62,4 @@ Retrieve a list of user sessions sorted in descending order by start times.
 
 `curl  -H 'Content-Type: application/json' -X POST -d '{"data": { "email": "", "companyKey": "", "companySecret": "" }}' 'https://us-central1-chat-6f260.cloudfunctions.net/corporateUserSessions'`
 
-
+`companyKey` and `companySecret` are the private api key and api secret provided to your organization.
