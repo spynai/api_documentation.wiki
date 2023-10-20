@@ -1,4 +1,4 @@
-Fit Hub API is a gateway to seamlessly embed generative AI based hyper-customized wellness experience into your applications. This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints to making successful requests and handling responses.
+Fit Hub API is a gateway to seamlessly embed generative AI based hyper-customized wellness experience into your applications. This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints, to making successful requests and handling responses. Below are the list of steps to get you onboarded quickly.
 
 ## Step 1: Set up your API key
 
