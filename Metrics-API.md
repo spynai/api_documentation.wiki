@@ -13,10 +13,9 @@ Following endpoint allows you to retrieve aggregate user statistics on their per
     companySecret: string;
     contentState?: 'All' | 'Ended';
 }
+```
 
 - `contentState` indicates whether to perform aggregation over all started or only completed sessions.
-
-```
 
 ## Returns
 
