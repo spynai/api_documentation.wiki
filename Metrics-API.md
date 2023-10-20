@@ -101,7 +101,7 @@ Following endpoint allows you to retrieve aggregate user statistics on their per
 
 # Corporate Metrics
 
-Following endpoint can be used to query the metrics at an organization level and retrieve data of how you as a company fared within the same time frames. Request body and the returned response remains the same when accessing this endpoint.
+Following endpoint can be used to query the metrics at an organization level and retrieve data of how you as a company fared within the same time frames. The returned response object structure remains the same when accessing this endpoint.
 
 `POST https://us-central1-chat-6f260.cloudfunctions.net/corporateStats`
 
@@ -118,6 +118,8 @@ Following endpoint can be used to query the metrics at an organization level and
 ```
 
 - `contentState` indicates whether to perform aggregation over all started or only completed sessions.
+
+- Provide a `subOrganizationId` if the aggregate is to be performed at an organization level otherwise the stats are returned for the entire company.
 
 ## Returns
 
