@@ -246,3 +246,5 @@ Following endpoint can be used to query the metrics at an organization level and
     },
 ]
 ```
+
+<b>Note:</b> `companyKey` and `companySecret` are the private api key and api secret provided to your organization.
