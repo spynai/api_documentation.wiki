@@ -1,4 +1,4 @@
-With Fit Hub API you can access raw user session data or aggregate metrics on user activity.
+With Fit Hub API you can access raw user session data to aggregate metrics on user activity.
 
 # User Session Data
 
