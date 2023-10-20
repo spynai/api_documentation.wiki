@@ -46,7 +46,7 @@ The returned object from the endpoint is a json blob with the following data str
 }
 ```
 
-Parse and retrieve the token from the response body. The received token is a Jason Web Token (JWT) that'll be used to securely access all Fit Hub API endpoints. This token remains valid for 1 hour after which it needs to be generated again for each subsequent API access.
+Parse and retrieve the token from the response body. The received token is a Json Web Token (JWT) that'll be used to securely access all Fit Hub API endpoints. This token remains valid for 1 hour after which it needs to be generated again for each subsequent API access.
 
 ## Step 3: Access the Fit Hub experience
 
