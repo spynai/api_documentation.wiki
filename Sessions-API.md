@@ -56,7 +56,7 @@ Retrieve a list of user sessions sorted in descending order by start times.
 
 - The session type enum describes the type of content user did in that particular session.
 
-- Status indicates the state of the logged session. 'Ended' indicates that the session was completed, 'Started' indicates that the session was started but discarded due to unknown user action and 'Incomplete' indicates that the user exited the session before completing it.
+- Status indicates the state of the logged session: 'Ended' indicates that the session was completed, 'Started' indicates that the session was started but discarded due to an unknown user action and 'Incomplete' indicates that the user exited the session before completing it.
 
 ## Exampled Usage
 
