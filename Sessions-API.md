@@ -58,7 +58,7 @@ Retrieve a list of user sessions sorted in descending order by start times.
 
 - Status indicates the state of the logged session: 'Ended' indicates that the session was completed, 'Started' indicates that the session was started but discarded due to an unknown user action and 'Incomplete' indicates that the user exited the session before completing it.
 
-## Exampled Usage
+## Example Usage
 
 `curl  -H 'Content-Type: application/json' -X POST -d '{"data": { "email": "", "companyKey": "", "companySecret": "" }}' 'https://us-central1-chat-6f260.cloudfunctions.net/corporateUserSessions'`
 
