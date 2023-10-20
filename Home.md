@@ -1,18 +1,14 @@
-We're excited to introduce you to the Fithub API, a gateway to seamlessly integrate the cutting-edge wellness experience of Fithub into your own applications. With the power of state-of-the-art GenAI technology, Fithub delivers hyper-personalized wellness content, and now you can bring this experience directly to your users through our APIs.
+Fit Hub API is a gateway to seamlessly embed generative AI based hyper-customized wellness experience into your applications. This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints to making successful requests and handling responses.
 
-# Quickstart
+## Step 1: Set up your API key
 
-This documentation will provide you with all the essential information you need to get started, from understanding the API endpoints to making successful requests and handling responses.
-
-## Step 1: Setting up your API key
-
-We'll provide you with a unique api key and api secret. You'll need these credentials to authenticate users and integrate the Fithub experience within your app.
+We'll provide you with a unique api key and api secret. You'll need these credentials to authenticate your app users and embed Fit Hub experience within your app.
 
 <b>Note:</b> Make sure to not share the credentials with anyone! The API key and secret should remain private.
 
 ## Step 2: Authenticate User Credentials
 
-Before accessing the fithub app api, it is necessary for your users to be authenticated. Send an authentication request to the following endpoint using the library of your choice or the terminal:
+Before accessing the Fit Hub app api, it is necessary for your app users to be authenticated. Send an authentication request to the following endpoint using the library of your choice or the terminal:
 
 `https://us-central1-chat-6f260.cloudfunctions.net/corporateApiAuthentication`
 
@@ -24,8 +20,8 @@ This is a POST API that accepts 4 arguments in its body (and 2 optional fields):
     "email": string, // unique user email
     "api_key": string, // provided credential
     "api_secret": string, // provided credential
-    "sub_organization_id": string, // (optional) segment group of users by unique ids
-    "sub_organization_name": string, // (optional) segment names
+    "sub_organization_id": string, // (optional) corporate/organization id of the user  
+    "sub_organization_name": string, // (optional) corporate/organization name of the user  
 }
 ```
 
@@ -50,12 +46,12 @@ The returned object from the endpoint is a json blob with the following data str
 }
 ```
 
-Parse and retrieve the token from the response body. The received token is a standard JWT token that'll be used to securely access all Fithub API endpoints. This token remains valid for 1 hour after which it needs to be generated again for each subsequent API access.
+Parse and retrieve the token from the response body. The received token is a standard JWT token that'll be used to securely access all Fit Hub API endpoints. This token remains valid for 1 hour after which it needs to be generated again for each subsequent API access.
 
-## Step 3: Access the Fithub experience
+## Step 3: Access the Fit Hub experience
 
-After authenticating user credentials and receiving the token, Fithub app experience can be accessed from within your app using the endpoint:
+After authenticating user credentials and receiving the token, Fit Hub app experience can be accessed from within your app using the endpoint:
 
 `https://chat-6f260.web.app/corporation?token=<received token from authentication api>`
 
-Integrate the endpoint as an iframe, webview or redirect your users to the web for a truly transformative wellness experience.
+You can integrate the endpoint as an iframe, webview or redirect your users to the web.
