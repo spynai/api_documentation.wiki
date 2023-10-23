@@ -30,9 +30,9 @@ Use the filterEndTime and filterStartTime to filter user sessions between partic
 
 ```javascript
 {
-    data: Session[], // list of user session objects
-    success: boolean,
-    error: string | null,
+    "data": Session[], // list of user session objects
+    "success": true,
+    "error": null
 }
 ```
 
@@ -40,26 +40,10 @@ Use the filterEndTime and filterStartTime to filter user sessions between partic
 
 ```javascript
 {
-    endTime: Date;
-    startTime: Date;
-    status: 'Completed' | 'Incomplete';
-    percentComplete: number; // percentage of session completed by the user
-    contentDuration: number; // actual content duration, in minutes
-    sessionDuration: number; // time spent by the user, in minutes
-    sessionType: 'Workout' | 'Meditation' | 'Flexibility' | 'Yoga';
-    workout: {
-        id: string;
-        name: string;
-        collectionName: string;
-    };
-    sessionId?: string | null;
-}
-
-{
     "endTime": "2023-10-23T10:00:00.000Z",
     "startTime": "2023-10-23T09:00:00.000Z",
-    "status": "Ended", // 'Ended' | 'Incomplete' | 'Started'
-    "percentComplete": 75,
+    "status": "Complete", //'Complete' | 'Incomplete' 
+    "percentComplete": 75, //in percentage
     "contentDuration": 30, // in minutes
     "sessionDuration": 60, // in minutes
     "sessionType": "Workout", // 'Workout' | 'Meditation' | 'Flexibility' | 'Yoga'
