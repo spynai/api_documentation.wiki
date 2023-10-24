@@ -42,8 +42,8 @@ Use the filterEndTime and filterStartTime to filter user sessions between partic
 {
     "endTime": "2023-10-23T10:00:00.000Z",
     "startTime": "2023-10-23T09:00:00.000Z",
-    "status": "Complete", //'Complete' | 'Incomplete' 
-    "percentComplete": 75, //in percentage
+    "status": "Complete", // 'Complete' | 'Incomplete' 
+    "percentComplete": 75, // in percentage
     "contentDuration": 30, // in minutes
     "sessionDuration": 60, // in minutes
     "sessionType": "Workout", // 'Workout' | 'Meditation' | 'Flexibility' | 'Yoga'
