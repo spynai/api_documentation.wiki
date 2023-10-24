@@ -8,8 +8,8 @@ Use a simple HTTP request; no JavaScript. Set the Fit Hub API URL as the src att
 
 ```
 <iframe
-  width="600"
-  height="450"
+  width="375"
+  height="812"
   style="border:0"
   loading="lazy"
   allowfullscreen
@@ -17,3 +17,11 @@ Use a simple HTTP request; no JavaScript. Set the Fit Hub API URL as the src att
   src="https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN">
 </iframe>
 ```
+
+## Flutter
+
+Use the `WebView` widget to include an iframe in a Flutter mobile or web app.
+
+[href](https://pub.dev/packages/webview_flutter)https://pub.dev/packages/webview_flutter
+
+## React Native
