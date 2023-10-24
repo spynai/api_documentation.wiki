@@ -66,6 +66,6 @@ class _MyAppState extends State<MyApp> {
 }
 ```
 
-That's how easy it is to add to display a Fit Hub like an iFrame inside your Flutter application. The WebView plugin automatically uses the Android WebView in case of Android applications and WKWebView in case of iOS applications.
+That's how easy it is to add Fit Hub like an iFrame inside your Flutter application. The WebView plugin automatically uses the Android WebView in case of Android applications and WKWebView in case of iOS applications.
 
 ## React Native
