@@ -4,7 +4,7 @@ You can place the Fit Hub API on your web page or within your app as a simple if
 
 ## Web
 
-Use a simple HTTP request; no JavaScript. Set the Fit Hub API URL as the src attribute of an iframe.
+Use a simple HTTP request. Set the Fit Hub API URL as the src attribute of an iframe.
 
 ```
 <iframe
