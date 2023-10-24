@@ -16,7 +16,28 @@ Use a simple HTTP request. Set the Fit Hub API URL as the src attribute of an if
 </iframe>
 ```
 
-## Flutter
+### React
+
+A simple app example to add Fit Hub to your react app:
+
+```
+function App() {
+  return (
+    <div className="App">
+      <h3>Fit Hub in React</h3>
+      <iframe src="https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN" width={375} height={812}></iframe>
+    </div>
+  );
+}
+
+export default App;
+```
+
+## Mobile Apps
+
+Below are examples to embed the API in some of the popular mobile app libraries.
+
+### Flutter
 
 Use the `WebView` widget to include an iframe in a Flutter mobile or web app. WebView allows you to interact with the site content using native code and have greater control over how it is displayed and organized.
 
@@ -67,19 +88,26 @@ class _MyAppState extends State<MyApp> {
 
 That's how easy it is to add Fit Hub like an iFrame inside your Flutter application. The WebView plugin automatically uses the Android WebView in case of Android applications and WKWebView in case of iOS applications.
 
-## React Native
+### React Native
 
-A simple app example to add Fit Hub to your react app:
+Similarly React Native provides a web view component.
+
+1. Install the react-native-webview component,
+
+`npm install --save react-native-webview`
+
+2. Once you install the component in your project, you can use it as shown below,
 
 ```
-function App() {
-  return (
-    <div className="App">
-      <h3>Fit Hub in React</h3>
-      <iframe src="https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN" width={375} height={812}></iframe>
-    </div>
-  );
-}
+import { WebView } from 'react-native-webview'; 
 
-export default App;
+class MyInlineFitHubWeb extends Component { 
+  render() { 
+    return ( 
+      <WebView 
+        originWhitelist={['*']} 
+        source={{ html: "<iFrame src='https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN' />" }} /> 
+    ); 
+  } 
+}
 ```
