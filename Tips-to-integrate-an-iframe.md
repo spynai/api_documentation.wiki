@@ -12,7 +12,6 @@ Use a simple HTTP request; no JavaScript. Set the Fit Hub API URL as the src att
   height="812"
   style="border:0"
   loading="lazy"
-  allowfullscreen
   referrerpolicy="no-referrer-when-downgrade"
   src="https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN">
 </iframe>
