@@ -6,6 +6,7 @@ You can place the Fit Hub API on your web page or within your app as a simple if
 
 Use a simple HTTP request; no JavaScript required. Set the Fit Hub API URL as the src attribute of an iframe.
 
+```
 <iframe
   width="600"
   height="450"
@@ -13,6 +14,6 @@ Use a simple HTTP request; no JavaScript required. Set the Fit Hub API URL as th
   loading="lazy"
   allowfullscreen
   referrerpolicy="no-referrer-when-downgrade"
-  src="https://www.google.com/maps/embed/v1/place?key=API_KEY
-    &q=Space+Needle,Seattle+WA">
+  src="https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN">
 </iframe>
+```
