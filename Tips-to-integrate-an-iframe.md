@@ -58,7 +58,7 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          title: const Text("Flutter WebView"),
+          title: const Text("Fit Hub WebView"),
         ),
         body: WebViewWidget(controller: webViewController));
   }
@@ -68,3 +68,18 @@ class _MyAppState extends State<MyApp> {
 That's how easy it is to add Fit Hub like an iFrame inside your Flutter application. The WebView plugin automatically uses the Android WebView in case of Android applications and WKWebView in case of iOS applications.
 
 ## React Native
+
+A simple app example to add Fit Hub to your react app:
+
+```
+function App() {
+  return (
+    <div className="App">
+      <h3>Fit Hub in React</h3>
+      <iframe src="https://chat-6f260.web.app/corporation?token=AUTHENTICATION_TOKEN" width={375} height={812}></iframe>
+    </div>
+  );
+}
+
+export default App;
+```
