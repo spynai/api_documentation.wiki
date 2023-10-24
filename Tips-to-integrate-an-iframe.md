@@ -22,6 +22,6 @@ Use a simple HTTP request; no JavaScript. Set the Fit Hub API URL as the src att
 
 Use the `WebView` widget to include an iframe in a Flutter mobile or web app.
 
-[href](https://pub.dev/packages/webview_flutter)https://pub.dev/packages/webview_flutter
+[https://pub.dev/packages/webview_flutter](https://pub.dev/packages/webview_flutter)
 
 ## React Native
