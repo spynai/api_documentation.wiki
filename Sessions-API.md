@@ -34,11 +34,11 @@ Use the filterEndTime and filterStartTime to filter user sessions between partic
         "email": {
             "data": Session[], // list of user session objects
             "code": 200 | 400 | 404 | 500,
-            "error": string,
+            "error": string | null,
         },
     }[], // list of data objects for each email
     "success": true,
-    "error": null
+    "error": string | null
 }
 ```
 
