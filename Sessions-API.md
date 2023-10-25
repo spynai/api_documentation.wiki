@@ -15,7 +15,7 @@ Endpoint: POST https://us-central1-chat-6f260.cloudfunctions.net/corporateUserSe
 {
     "page": 1, // enable pagination
     "limit": 10, // enable pagination
-    "email": "user@example.com",
+    "emails": ["user@example.com"], // list of user email ids
     "companyKey": "your_company_key",
     "companySecret": "your_company_secret",
     "filterEndTime": "2023-10-23T00:00:00.000Z", // Javascript Date Object
@@ -30,7 +30,13 @@ Use the filterEndTime and filterStartTime to filter user sessions between partic
 
 ```javascript
 {
-    "data": Session[], // list of user session objects
+    "data": {
+        "email": {
+            "data": Session[], // list of user session objects
+            "code": 200 | 400 | 404 | 500,
+            "error": string,
+        },
+    }[], // list of data objects for each email
     "success": true,
     "error": null
 }
