@@ -10,7 +10,7 @@ We'll provide you with a unique api key and api secret. You'll need these creden
 
 Before accessing the Fit Hub app api, it is necessary for your app users to be authenticated. Send an authentication request to the following endpoint using the library of your choice or the terminal:
 
-`https://us-central1-chat-6f260.cloudfunctions.net/corporateApiAuthentication`
+`https://api-maincorporate.aifithub.com/users/corporateApiAuthentication`
 
 This is a POST API that accepts 4 arguments in its body (and 2 optional fields):
 
